@@ -1,0 +1,5 @@
+agents:
+  queue: "amr-lajur1741-h"
+steps:
+  - label: "Tests"
+    command: "echo running tests"
